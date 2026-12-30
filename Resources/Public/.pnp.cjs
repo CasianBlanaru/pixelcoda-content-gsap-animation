@@ -611,7 +611,7 @@ const RAW_RUNTIME_STATE =
           ["node-gyp", "npm:12.3.0"],\
           ["nopt", "npm:9.0.0"],\
           ["proc-log", "npm:6.1.0"],\
-          ["semver", "npm:7.8.1"],\
+          ["semver", "npm:7.8.6"],\
           ["tar", "npm:7.5.22"],\
           ["tinyglobby", "npm:0.2.17"],\
           ["undici", "npm:6.29.1"],\
@@ -706,10 +706,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["semver", [\
-      ["npm:7.8.1", {\
-        "packageLocation": "../../../../.yarn/berry/cache/semver-npm-7.8.1-9448873cc9-10c0.zip/node_modules/semver/",\
+      ["npm:7.8.6", {\
+        "packageLocation": "../../../../.yarn/berry/cache/semver-npm-7.8.6-233581c96f-10c0.zip/node_modules/semver/",\
         "packageDependencies": [\
-          ["semver", "npm:7.8.1"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
